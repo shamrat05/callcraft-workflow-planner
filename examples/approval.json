@@ -1,0 +1,9 @@
+{
+  "type": "approval",
+  "request": "Supplier onboarding",
+  "source": "Supplier request form",
+  "destination": "Approval queue",
+  "owner": "Purchasing",
+  "nextAction": "Check the required documents and approve or return the request",
+  "reply": "Your supplier request is ready for review. Purchasing will confirm the decision."
+}

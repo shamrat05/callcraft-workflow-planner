@@ -1,0 +1,21 @@
+{
+  "name": "@callcraftstudio/workflow-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan a request handover, test recovery and export a workflow brief locally.",
+  "license": "MIT",
+  "author": "Shamrat",
+  "homepage": "https://callcraftstudio.com/tools/workflow-planner/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shamrat05/callcraft-workflow-planner.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "brief": "node cli.mjs examples/approval.json"
+  }
+}
