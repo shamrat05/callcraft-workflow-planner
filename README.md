@@ -1,6 +1,6 @@
-# CallCraft workflow planner
+# CallCraft Studio workflow planner
 
-Map a business request to its owner and next action, test a failed handover, and export a Markdown brief for the team. No dependencies, account or network connection.
+A free workflow planner by CallCraft Studio, led by Shamrat. Map a business request to its owner and next action, test a failed handover, and export a Markdown brief for the team. No dependencies, account or network connection.
 
 Use the [browser planner](https://callcraftstudio.com/tools/workflow-planner/) or run the same planning model locally with Node.js 20 or later.
 
@@ -46,6 +46,8 @@ The model keeps one record in memory. It does not send messages, authenticate ac
 
 ## Record the current workload
 
-Use CallCraft's [workflow cost calculator](https://callcraftstudio.com/tools/workflow-cost/) to record handling time and staff cost before changing a process. For a wider build, the [software decision guide](https://callcraftstudio.com/guides/customize-integrate-or-build-software/) compares native configuration, customization, integration and custom software.
+Use the CallCraft Studio [workflow cost calculator](https://callcraftstudio.com/tools/workflow-cost/) to record handling time and staff cost before changing a process. For a wider build, the [software decision guide](https://callcraftstudio.com/guides/customize-integrate-or-build-software/) compares native configuration, customization, integration and custom software.
+
+When the brief is ready to build, [workflow automation](https://callcraftstudio.com/services/automation/) connects the route you mapped. If requests need their own queue and permissions, see [custom software and internal tools](https://callcraftstudio.com/services/internal-tools/) by CallCraft Studio.
 
 Maintained by [Shamrat at CallCraft Studio](https://callcraftstudio.com/about/). Original planner code is released under the MIT license. This repository contains no client records, website source, artwork or fonts.
